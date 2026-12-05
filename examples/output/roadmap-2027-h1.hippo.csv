@@ -1,0 +1,25 @@
+id,title,timeframe,effort,origin,origin_label,confidence,backed_by_evidence,why
+RM-01,AI dispatch copilot,Now,13,exec,Exec request (HiPPO),97,no,An exec role asked for it: “The CEO wants an AI story for the Series B…”; The source column names an exec role (CEO).; Tagged as an exec request (strategic).
+RM-02,Offline mode for the technician app,Now,8,customer,Customer evidence,97,yes,6 support tickets link to RM-02.; 23 customer requests or votes recorded.; 2 customer quotes and 1 more note mention RM-02 in the evidence folder.
+RM-03,Refresh the customer portal look,Now,5,exec,Exec request (HiPPO),97,no,"Attributed to an exec role: “Per the CMO, refresh the portal before…”; The source column names an exec role (leadership)."
+RM-04,Move the job queue off the legacy cron runner,Now,5,techdebt,Tech debt,97,no,The source column says engineering.; Describes tech debt or platform work: “Move the job queue off the legacy cron runner”; Tagged as tech debt.
+RM-05,Route planning v2,Now,8,data,Product data,97,yes,The source column says data (analytics).; Points to product data: “Funnel data shows a 31% drop-off at the route…”; Cites data evidence: metrics/route-planning-funnel.md.
+RM-06,Accept crypto payments on invoices,Next,5,exec,Exec request (HiPPO),95,no,The source column names an exec role (founder).; Came from an exec forum: “Founder idea after a fintech conference…”
+RM-07,Recurring maintenance plans,Now,8,customer,Customer evidence,97,yes,7 support tickets link to RM-07.; 17 customer requests or votes recorded.; The source column says customers.
+RM-08,Gantt timeline view,Next,5,competitor,Competitor parity,92,yes,A named rival already has it: “Jobber has this and RFP checklists keep…”; Mentions a competitor by name: “Jobber has this and RFP checklists…”; Cites competitor evidence: competitors/teardown.md.
+RM-09,Revenue dashboard for leadership,Next,5,exec,Exec request (HiPPO),97,no,An exec role asked for it: “VP Sales asked for a revenue dashboard he…”; The source column names an exec role (VP).; Came from an exec forum: “…screenshot for the monthly board deck.”
+RM-10,Upgrade Postgres 12 to 16,Now,3,techdebt,Tech debt,97,no,The source column says engineering (platform).; Describes tech debt or platform work: “Upgrade Postgres 12 to 16”; Tagged as tech debt.
+RM-11,SMS reminders before every job,Now,3,data,Product data,97,yes,The source column says data (growth).; Points to product data: “…a reminder and 7% with one (holdout test EXP-12).”; Cites data evidence: metrics/sms-holdout.md.
+RM-12,Smart scheduling assistant,Next,13,exec,Exec request (HiPPO),70,no,"Attributed to a named person, not to customers or data: “Per [a named person], we need an assistant that…”; The source column names a person with no role or evidence."
+RM-13,Multi-currency invoicing,Next,5,exec,Exec request (HiPPO),97,no,An exec role asked for it: “The board asked for multi-currency before…”; The source column names an exec role (board).
+RM-14,Technician time tracking,Now,5,customer,Customer evidence,97,yes,11 customer requests or votes recorded.; The source column says customers (research).; 1 customer quote and 1 more note mention RM-14 in the evidence folder.
+RM-15,Dark mode,Later,2,unknown,Unknown,0,no,"No signal: no source column, tags, evidence, tickets or telling words."
+RM-16,QuickBooks sync rewrite,Now,8,techdebt,Tech debt,85,yes,The source column says engineering.; Describes tech debt or platform work: “QuickBooks sync rewrite”; Tagged as tech debt.
+RM-17,Partner app marketplace,Later,13,exec,Exec request (HiPPO),97,no,Attributed to an exec role: “Strategic bet from the leadership offsite: open an app…”; The source column names an exec role (leadership).; Came from an exec forum: “Strategic bet from the leadership…”
+RM-18,Photo annotations on jobs,Next,3,customer,Customer evidence,97,yes,6 customer requests or votes recorded.; Customers asked or struggled: “Technicians want to circle the problem on a…”; 1 support ticket link to RM-18.
+RM-19,Parts inventory tracking,Later,8,competitor,Competitor parity,97,no,The source column says competitor parity (competitive).; A named rival already has it: “ServiceTitan offers it and mid-market deals…”; Mentions a competitor by name: “ServiceTitan offers it and mid-market…”
+RM-20,Voice notes to job summary,Later,8,exec,Exec request (HiPPO),84,yes,An exec role asked for it: “The CEO asked for this after a demo at a…”; The source column names an exec role (CEO).
+RM-21,Online booking widget,Next,5,unknown,Unknown,0,no,"No signal: no source column, tags, evidence, tickets or telling words."
+RM-22,Faster technician app cold start,Next,3,techdebt,Tech debt,60,no,Describes tech debt or platform work: “p95 cold start is 6.2 seconds on…”
+RM-23,Security page for the data room,Later,2,exec,Exec request (HiPPO),97,no,An exec role asked for it: “Our investors asked for a SOC 2 page before…”; The source column names an exec role (CFO).
+RM-24,Bulk job import from CSV,Next,3,customer,Customer evidence,95,yes,The source column says customers.; 5 customer requests or votes recorded.; 2 support tickets link to RM-24.

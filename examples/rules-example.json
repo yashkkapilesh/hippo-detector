@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {"id": "qbr-ask", "origin": "exec", "weight": 2.5, "regex": "\\bcame out of the qbr\\b",
+     "description": "came from an exec forum", "scope": "text"},
+    {"id": "gong-call", "origin": "customer", "weight": 1.5, "regex": "\\bgong call\\b",
+     "description": "cites a recorded customer call", "scope": "text"}
+  ],
+  "competitors": ["Jobber", "ServiceTitan", "Housecall Pro"]
+}

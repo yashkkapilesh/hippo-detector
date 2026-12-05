@@ -1,0 +1,6 @@
+{
+  "name": "hippo-detector",
+  "description": "Roadmap provenance for PMs and product ops: tags every roadmap item by where it came from (customer evidence, product data, exec request, competitor parity, tech debt, unknown) with a confidence and the reason, then prints your Roadmap DNA: '38% HiPPO'. Deterministic, local, stdlib Python. Reports roles, never names.",
+  "topics": ["product-management", "roadmap", "hippo", "prioritization", "product-ops", "evidence", "decision-making", "agent-skills", "cli", "python", "product-strategy", "stakeholder-management"],
+  "homepage": ""
+}

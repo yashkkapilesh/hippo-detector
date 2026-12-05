@@ -1,0 +1,153 @@
+hippo-detector  roadmap-2027-h1.csv
+
+38% of this roadmap came from exec requests
+9 of 24 items trace back to an exec request; 8 of them have no customer or data
+evidence behind them. Exec requests carry 47% of the estimated effort. 2 items
+have no traceable origin.
+
+Roadmap DNA  HCHTDHCPHT DHHCUTHCPH UTHC
+             H HiPPO  C Customer  D Data  P Parity  T Tech debt  U Unknown
+
+  Origin                 Items  Share  Effort
+  Exec request (HiPPO)       9    38%     47%  ████████████
+  Customer evidence          5    21%     18%  ███████
+  Product data               2     8%      8%  ███
+  Competitor parity          2     8%      9%  ███
+  Tech debt                  4    17%     13%  ██████
+  Unknown                    2     8%      5%  ███
+
+  Backed by evidence      10 of 24 items have customer or data evidence
+  Exec asks, no evidence  8
+  Checked against         research (5 files); tickets.csv (18 tickets)
+
+  ID      Origin     Conf  Item
+
+  RM-01   HiPPO        97  AI dispatch copilot
+                           - An exec role asked for it: “The CEO wants an AI
+                             story for the Series B…”
+                           - The source column names an exec role (CEO).
+                           - No customer or data evidence behind it.
+
+  RM-02   Customer     97  Offline mode for the technician app
+                           - 6 support tickets link to RM-02.
+                           - 23 customer requests or votes recorded.
+
+  RM-03   HiPPO        97  Refresh the customer portal look
+                           - Attributed to an exec role: “Per the CMO, refresh
+                             the portal before…”
+                           - The source column names an exec role (leadership).
+                           - No customer or data evidence behind it.
+
+  RM-04   Tech debt    97  Move the job queue off the legacy cron runner
+                           - The source column says engineering.
+                           - Describes tech debt or platform work: “Move the job
+                             queue off the legacy cron runner”
+
+  RM-05   Data         97  Route planning v2
+                           - The source column says data (analytics).
+                           - Points to product data: “Funnel data shows a 31%
+                             drop-off at the route…”
+
+  RM-06   HiPPO        95  Accept crypto payments on invoices
+                           - The source column names an exec role (founder).
+                           - Came from an exec forum: “Founder idea after a
+                             fintech conference…”
+                           - No customer or data evidence behind it.
+
+  RM-07   Customer     97  Recurring maintenance plans
+                           - 7 support tickets link to RM-07.
+                           - 17 customer requests or votes recorded.
+
+  RM-08   Parity       92  Gantt timeline view
+                           - A named rival already has it: “Jobber has this and
+                             RFP checklists keep…”
+                           - Mentions a competitor by name: “Jobber has this and
+                             RFP checklists…”
+                           - Also backed: the source column says sales (weaker
+                             customer pull).
+
+  RM-09   HiPPO        97  Revenue dashboard for leadership
+                           - An exec role asked for it: “VP Sales asked for a
+                             revenue dashboard he…”
+                           - The source column names an exec role (VP).
+                           - No customer or data evidence behind it.
+
+  RM-10   Tech debt    97  Upgrade Postgres 12 to 16
+                           - The source column says engineering (platform).
+                           - Describes tech debt or platform work: “Upgrade
+                             Postgres 12 to 16”
+
+  RM-11   Data         97  SMS reminders before every job
+                           - The source column says data (growth).
+                           - Points to product data: “…a reminder and 7% with
+                             one (holdout test EXP-12).”
+
+  RM-12   HiPPO        70  Smart scheduling assistant
+                           - Attributed to a named person, not to customers or
+                             data: “Per [a named person], we need an assistant
+                             that…”
+                           - The source column names a person with no role or
+                             evidence.
+                           - No customer or data evidence behind it.
+
+  RM-13   HiPPO        97  Multi-currency invoicing
+                           - An exec role asked for it: “The board asked for
+                             multi-currency before…”
+                           - The source column names an exec role (board).
+                           - No customer or data evidence behind it.
+
+  RM-14   Customer     97  Technician time tracking
+                           - 11 customer requests or votes recorded.
+                           - The source column says customers (research).
+
+  RM-15   Unknown       -  Dark mode
+                           - No signal: no source column, tags, evidence,
+                             tickets or telling words.
+
+  RM-16   Tech debt    85  QuickBooks sync rewrite
+                           - The source column says engineering.
+                           - Describes tech debt or platform work: “QuickBooks
+                             sync rewrite”
+                           - Also backed: 2 support tickets link to RM-16.
+
+  RM-17   HiPPO        97  Partner app marketplace
+                           - Attributed to an exec role: “Strategic bet from the
+                             leadership offsite: open an app…”
+                           - The source column names an exec role (leadership).
+                           - No customer or data evidence behind it.
+
+  RM-18   Customer     97  Photo annotations on jobs
+                           - 6 customer requests or votes recorded.
+                           - Customers asked or struggled: “Technicians want to
+                             circle the problem on a…”
+
+  RM-19   Parity       97  Parts inventory tracking
+                           - The source column says competitor parity
+                             (competitive).
+                           - A named rival already has it: “ServiceTitan offers
+                             it and mid-market deals…”
+
+  RM-20   HiPPO        84  Voice notes to job summary
+                           - An exec role asked for it: “The CEO asked for this
+                             after a demo at a…”
+                           - The source column names an exec role (CEO).
+                           - Also backed: cites customer evidence:
+                             interviews/hvac-pros.md.
+
+  RM-21   Unknown       -  Online booking widget
+                           - No signal: no source column, tags, evidence,
+                             tickets or telling words.
+
+  RM-22   Tech debt    60  Faster technician app cold start
+                           - Describes tech debt or platform work: “p95 cold
+                             start is 6.2 seconds on…”
+
+  RM-23   HiPPO        97  Security page for the data room
+                           - An exec role asked for it: “Our investors asked for
+                             a SOC 2 page before…”
+                           - The source column names an exec role (CFO).
+                           - No customer or data evidence behind it.
+
+  RM-24   Customer     95  Bulk job import from CSV
+                           - The source column says customers.
+                           - 5 customer requests or votes recorded.

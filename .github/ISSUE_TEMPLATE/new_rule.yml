@@ -1,0 +1,35 @@
+name: New signal or rule
+description: Propose a wording cue, source-column value, column alias, evidence file type or URL hint
+labels: ["rule"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Wording cue in item text
+        - Source / requester column value
+        - Tag or label value
+        - Column alias (export format)
+        - Evidence file type or naming
+        - Evidence URL hint (tool domain)
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Origin it points to
+      options: [Exec request, Customer evidence, Product data, Competitor parity, Tech debt]
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example rows
+      description: At least two that SHOULD match and one that should NOT. Use roles, not names.
+    validations:
+      required: true
+  - type: input
+    id: regex
+    attributes:
+      label: Suggested regex (optional)

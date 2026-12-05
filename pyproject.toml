@@ -1,0 +1,68 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hippo-detector"
+version = "0.1.0"
+description = "Roadmap provenance: tags every roadmap item by where it came from (customers, data, exec request, competitor parity, tech debt, unknown) with a confidence and the reason. Roadmap DNA: 38% HiPPO."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "yashkkapilesh" }]
+keywords = ["roadmap", "product-management", "hippo", "prioritization", "evidence", "product-ops", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/yashkkapilesh/hippo-detector"
+Issues = "https://github.com/yashkkapilesh/hippo-detector/issues"
+Changelog = "https://github.com/yashkkapilesh/hippo-detector/blob/main/CHANGELOG.md"
+
+[project.scripts]
+hippo-detector = "hippo_detector.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hippo_detector"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"src/hippo_detector/report/card.py" = ["E501"]
+"src/hippo_detector/report/html.py" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["hippo_detector"]
+known-local-folder = ["helpers"]

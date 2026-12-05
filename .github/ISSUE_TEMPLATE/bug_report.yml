@@ -1,0 +1,33 @@
+name: Bug report
+description: An item is tagged wrong, something crashes, or a report renders wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping! Please do not paste a confidential roadmap or anyone's name. A made-up row that reproduces the issue is perfect."
+  - type: input
+    id: version
+    attributes:
+      label: hippo-detector version
+      placeholder: "hippo-detector --version"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal roadmap row and command
+      description: The CSV header and row(s), any evidence snippet, and the exact command.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: "e.g. expected Customer evidence (9 votes), got Unknown."
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and Python version

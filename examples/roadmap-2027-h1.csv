@@ -1,0 +1,25 @@
+id,title,description,timeframe,effort,requested_by,links,evidence,votes,labels
+RM-01,AI dispatch copilot,The CEO wants an AI story for the Series B deck: a chat assistant that auto-assigns jobs to crews.,Now,13,CEO,,,,strategic
+RM-02,Offline mode for the technician app,Technicians lose signal in basements and crawl spaces and job updates fail to sync. 9 customers asked for it in Q3.,Now,8,Support,ZD-4411; ZD-4502,interviews/hvac-pros.md,23,customer-request
+RM-03,Refresh the customer portal look,"Per the CMO, refresh the portal before the ServiceCon booth in March.",Now,5,Marketing leadership,,,,
+RM-04,Move the job queue off the legacy cron runner,The legacy cron runner sends duplicate reminders; two incidents in October paged on-call twice.,Now,5,Engineering,,,,tech-debt
+RM-05,Route planning v2,Funnel data shows a 31% drop-off at the route planning step; median time to plan a day is 14 minutes.,Now,8,Product analytics,,metrics/route-planning-funnel.md,,
+RM-06,Accept crypto payments on invoices,Founder idea after a fintech conference. No customer has asked yet.,Next,5,Founder,,,,
+RM-07,Recurring maintenance plans,Customers keep asking to bill service plans monthly instead of per visit.,Now,8,Customer success,ZD-4388,interviews/plumbing-co.md,17,customer-request
+RM-08,Gantt timeline view,Jobber has this and RFP checklists keep asking for a Gantt view of crews.,Next,5,Sales,,competitors/teardown.md,,
+RM-09,Revenue dashboard for leadership,VP Sales asked for a revenue dashboard he can screenshot for the monthly board deck.,Next,5,VP Sales,,,,
+RM-10,Upgrade Postgres 12 to 16,Postgres 12 reaches end of life in November and security patches stop.,Now,3,Platform,,,,tech-debt
+RM-11,SMS reminders before every job,No-show rate is 18% for jobs without a reminder and 7% with one (holdout test EXP-12).,Now,3,Growth,,metrics/sms-holdout.md,,
+RM-12,Smart scheduling assistant,"Per Marcus, we need an assistant that just knows which crew to send.",Next,13,Marcus,,,,
+RM-13,Multi-currency invoicing,The board asked for multi-currency before the Toronto launch.,Next,5,Board,,,,
+RM-14,Technician time tracking,Office managers spend about 3 hours a week reconciling paper timesheets.,Now,5,Research,,interviews/hvac-pros.md,11,
+RM-15,Dark mode,,Later,2,,,,,
+RM-16,QuickBooks sync rewrite,Rewrite the sync: the current integration fails on 6% of invoices and drives support load.,Now,8,Engineering,ZD-4620,,,tech-debt
+RM-17,Partner app marketplace,Strategic bet from the leadership offsite: open an app marketplace for partners.,Later,13,Leadership,,,,
+RM-18,Photo annotations on jobs,Technicians want to circle the problem on a photo before they send it to the homeowner.,Next,3,,,,6,
+RM-19,Parts inventory tracking,ServiceTitan offers it and mid-market deals stall on the checklist.,Later,8,Competitive intel,,competitors/teardown.md,,parity
+RM-20,Voice notes to job summary,The CEO asked for this after a demo at a trade show.,Later,8,CEO,,interviews/hvac-pros.md,,
+RM-21,Online booking widget,Let homeowners book a slot from the company website.,Next,5,,,,,
+RM-22,Faster technician app cold start,p95 cold start is 6.2 seconds on older Android phones.,Next,3,,,,,
+RM-23,Security page for the data room,Our investors asked for a SOC 2 page before the next round.,Later,2,CFO,,,,
+RM-24,Bulk job import from CSV,New accounts type jobs in by hand; activation takes 9 days on average.,Next,3,Customer success,ZD-4700,,5,

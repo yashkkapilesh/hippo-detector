@@ -1,0 +1,1236 @@
+{
+  "tool": "hippo-detector",
+  "version": "0.1.0",
+  "roadmap": "roadmap-2027-h1.csv",
+  "finding": "38% of this roadmap came from exec requests",
+  "summary": {
+    "items": 24,
+    "hippo_share": 37.5,
+    "hippo_effort_share": 47.3,
+    "backed_items": 10,
+    "unbacked_exec_requests": 8,
+    "dna": "HCHTDHCPHTDHHCUTHCPHUTHC",
+    "origins": [
+      {
+        "origin": "exec",
+        "label": "Exec request (HiPPO)",
+        "letter": "H",
+        "items": 9,
+        "share": 37.5,
+        "effort_share": 47.3
+      },
+      {
+        "origin": "customer",
+        "label": "Customer evidence",
+        "letter": "C",
+        "items": 5,
+        "share": 20.8,
+        "effort_share": 18.5
+      },
+      {
+        "origin": "data",
+        "label": "Product data",
+        "letter": "D",
+        "items": 2,
+        "share": 8.3,
+        "effort_share": 7.5
+      },
+      {
+        "origin": "competitor",
+        "label": "Competitor parity",
+        "letter": "P",
+        "items": 2,
+        "share": 8.3,
+        "effort_share": 8.9
+      },
+      {
+        "origin": "techdebt",
+        "label": "Tech debt",
+        "letter": "T",
+        "items": 4,
+        "share": 16.7,
+        "effort_share": 13.0
+      },
+      {
+        "origin": "unknown",
+        "label": "Unknown",
+        "letter": "U",
+        "items": 2,
+        "share": 8.3,
+        "effort_share": 4.8
+      }
+    ]
+  },
+  "checked_against": {
+    "evidence_dir": "research",
+    "evidence_files": 5,
+    "tickets": "tickets.csv",
+    "ticket_rows": 18
+  },
+  "items": [
+    {
+      "id": "RM-01",
+      "row": 2,
+      "title": "AI dispatch copilot",
+      "timeframe": "Now",
+      "effort": 13.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 8.5,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "exec-asked",
+          "weight": 3.0,
+          "reason": "an exec role asked for it: “The CEO wants an AI story for the Series B…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (CEO)",
+          "where": "source"
+        },
+        {
+          "origin": "exec",
+          "rule": "tag-exec",
+          "weight": 2.5,
+          "reason": "tagged as an exec request (strategic)",
+          "where": "tags"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-02",
+      "row": 3,
+      "title": "Offline mode for the technician app",
+      "timeframe": "Now",
+      "effort": 8.0,
+      "origin": "customer",
+      "label": "Customer evidence",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 22.5,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "customer",
+          "rule": "ticket-export",
+          "weight": 4.0,
+          "reason": "6 support tickets link to RM-02",
+          "where": "tickets"
+        },
+        {
+          "origin": "customer",
+          "rule": "customer-count",
+          "weight": 4.0,
+          "reason": "23 customer requests or votes recorded",
+          "where": "customers"
+        },
+        {
+          "origin": "customer",
+          "rule": "corpus-customer",
+          "weight": 3.5,
+          "reason": "2 customer quotes and 1 more note mention RM-02 in the evidence folder",
+          "where": "interviews/hvac-pros.md:8, interviews/hvac-pros.md:14"
+        },
+        {
+          "origin": "customer",
+          "rule": "source-customer",
+          "weight": 3.0,
+          "reason": "the source column says customers (support)",
+          "where": "source"
+        },
+        {
+          "origin": "customer",
+          "rule": "customers-asked",
+          "weight": 2.0,
+          "reason": "customers asked or struggled: “…updates fail to sync. 9 customers asked for it in Q3.”",
+          "where": "text"
+        },
+        {
+          "origin": "customer",
+          "rule": "tag-customer",
+          "weight": 2.0,
+          "reason": "tagged as a customer request",
+          "where": "tags"
+        },
+        {
+          "origin": "customer",
+          "rule": "linked-tickets",
+          "weight": 2.0,
+          "reason": "2 linked tickets found in the ticket export (ZD-4411, ZD-4502)",
+          "where": "links"
+        },
+        {
+          "origin": "customer",
+          "rule": "evidence-customer",
+          "weight": 2.0,
+          "reason": "cites customer evidence: interviews/hvac-pros.md",
+          "where": "evidence"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-03",
+      "row": 4,
+      "title": "Refresh the customer portal look",
+      "timeframe": "Now",
+      "effort": 5.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 6.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "per-exec",
+          "weight": 3.0,
+          "reason": "attributed to an exec role: “Per the CMO, refresh the portal before…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (leadership)",
+          "where": "source"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-04",
+      "row": 5,
+      "title": "Move the job queue off the legacy cron runner",
+      "timeframe": "Now",
+      "effort": 5.0,
+      "origin": "techdebt",
+      "label": "Tech debt",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 7.0
+      },
+      "signals": [
+        {
+          "origin": "techdebt",
+          "rule": "source-techdebt",
+          "weight": 3.0,
+          "reason": "the source column says engineering",
+          "where": "source"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tech-debt",
+          "weight": 2.0,
+          "reason": "describes tech debt or platform work: “Move the job queue off the legacy cron runner”",
+          "where": "text"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tag-techdebt",
+          "weight": 2.0,
+          "reason": "tagged as tech debt",
+          "where": "tags"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-05",
+      "row": 6,
+      "title": "Route planning v2",
+      "timeframe": "Now",
+      "effort": 8.0,
+      "origin": "data",
+      "label": "Product data",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 11.5,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "data",
+          "rule": "source-data",
+          "weight": 3.0,
+          "reason": "the source column says data (analytics)",
+          "where": "source"
+        },
+        {
+          "origin": "data",
+          "rule": "experiment",
+          "weight": 2.0,
+          "reason": "points to product data: “Funnel data shows a 31% drop-off at the route…”",
+          "where": "text"
+        },
+        {
+          "origin": "data",
+          "rule": "evidence-data",
+          "weight": 2.0,
+          "reason": "cites data evidence: metrics/route-planning-funnel.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "data",
+          "rule": "corpus-data",
+          "weight": 2.0,
+          "reason": "2 data passages mention RM-05 in the evidence folder",
+          "where": "metrics/route-planning-funnel.md:3, metrics/route-planning-funnel.md:5"
+        },
+        {
+          "origin": "data",
+          "rule": "metric",
+          "weight": 1.5,
+          "reason": "names a product metric: “Funnel data shows a 31% drop-off at…”",
+          "where": "text"
+        },
+        {
+          "origin": "data",
+          "rule": "number-delta",
+          "weight": 1.0,
+          "reason": "quotes a measured change: “Funnel data shows a 31% drop-off at the route planning…”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-06",
+      "row": 7,
+      "title": "Accept crypto payments on invoices",
+      "timeframe": "Next",
+      "effort": 5.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 95,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 5.5,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (founder)",
+          "where": "source"
+        },
+        {
+          "origin": "exec",
+          "rule": "exec-forum",
+          "weight": 2.5,
+          "reason": "came from an exec forum: “Founder idea after a fintech conference…”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-07",
+      "row": 8,
+      "title": "Recurring maintenance plans",
+      "timeframe": "Now",
+      "effort": 8.0,
+      "origin": "customer",
+      "label": "Customer evidence",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 21.28,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "customer",
+          "rule": "ticket-export",
+          "weight": 4.0,
+          "reason": "7 support tickets link to RM-07",
+          "where": "tickets"
+        },
+        {
+          "origin": "customer",
+          "rule": "customer-count",
+          "weight": 3.78,
+          "reason": "17 customer requests or votes recorded",
+          "where": "customers"
+        },
+        {
+          "origin": "customer",
+          "rule": "source-customer",
+          "weight": 3.0,
+          "reason": "the source column says customers",
+          "where": "source"
+        },
+        {
+          "origin": "customer",
+          "rule": "corpus-customer",
+          "weight": 3.0,
+          "reason": "2 customer quotes mention RM-07 in the evidence folder",
+          "where": "interviews/plumbing-co.md:5, interviews/plumbing-co.md:7"
+        },
+        {
+          "origin": "customer",
+          "rule": "customers-asked",
+          "weight": 2.0,
+          "reason": "customers asked or struggled: “Customers keep asking to bill service plans…”",
+          "where": "text"
+        },
+        {
+          "origin": "customer",
+          "rule": "tag-customer",
+          "weight": 2.0,
+          "reason": "tagged as a customer request",
+          "where": "tags"
+        },
+        {
+          "origin": "customer",
+          "rule": "evidence-customer",
+          "weight": 2.0,
+          "reason": "cites customer evidence: interviews/plumbing-co.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "customer",
+          "rule": "linked-tickets",
+          "weight": 1.5,
+          "reason": "1 linked ticket found in the ticket export (ZD-4388)",
+          "where": "links"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-08",
+      "row": 9,
+      "title": "Gantt timeline view",
+      "timeframe": "Next",
+      "effort": 5.0,
+      "origin": "competitor",
+      "label": "Competitor parity",
+      "confidence": 92,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 2.0,
+        "data": 0.0,
+        "competitor": 7.5,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "competitor",
+          "rule": "rival-has-it",
+          "weight": 2.0,
+          "reason": "a named rival already has it: “Jobber has this and RFP checklists keep…”",
+          "where": "text"
+        },
+        {
+          "origin": "competitor",
+          "rule": "named-competitor",
+          "weight": 2.0,
+          "reason": "mentions a competitor by name: “Jobber has this and RFP checklists…”",
+          "where": "text"
+        },
+        {
+          "origin": "competitor",
+          "rule": "evidence-competitor",
+          "weight": 2.0,
+          "reason": "cites competitor evidence: competitors/teardown.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "competitor",
+          "rule": "corpus-competitor",
+          "weight": 1.5,
+          "reason": "1 competitor passage mentions RM-08 in the evidence folder",
+          "where": "competitors/teardown.md:3"
+        },
+        {
+          "origin": "customer",
+          "rule": "source-sales",
+          "weight": 2.0,
+          "reason": "the source column says sales (weaker customer pull)",
+          "where": "source"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-09",
+      "row": 10,
+      "title": "Revenue dashboard for leadership",
+      "timeframe": "Next",
+      "effort": 5.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 8.5,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "exec-asked",
+          "weight": 3.0,
+          "reason": "an exec role asked for it: “VP Sales asked for a revenue dashboard he…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (VP)",
+          "where": "source"
+        },
+        {
+          "origin": "exec",
+          "rule": "exec-forum",
+          "weight": 2.5,
+          "reason": "came from an exec forum: “…screenshot for the monthly board deck.”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-10",
+      "row": 11,
+      "title": "Upgrade Postgres 12 to 16",
+      "timeframe": "Now",
+      "effort": 3.0,
+      "origin": "techdebt",
+      "label": "Tech debt",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 7.0
+      },
+      "signals": [
+        {
+          "origin": "techdebt",
+          "rule": "source-techdebt",
+          "weight": 3.0,
+          "reason": "the source column says engineering (platform)",
+          "where": "source"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tech-debt",
+          "weight": 2.0,
+          "reason": "describes tech debt or platform work: “Upgrade Postgres 12 to 16”",
+          "where": "text"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tag-techdebt",
+          "weight": 2.0,
+          "reason": "tagged as tech debt",
+          "where": "tags"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-11",
+      "row": 12,
+      "title": "SMS reminders before every job",
+      "timeframe": "Now",
+      "effort": 3.0,
+      "origin": "data",
+      "label": "Product data",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 8.5,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "data",
+          "rule": "source-data",
+          "weight": 3.0,
+          "reason": "the source column says data (growth)",
+          "where": "source"
+        },
+        {
+          "origin": "data",
+          "rule": "experiment",
+          "weight": 2.0,
+          "reason": "points to product data: “…a reminder and 7% with one (holdout test EXP-12).”",
+          "where": "text"
+        },
+        {
+          "origin": "data",
+          "rule": "evidence-data",
+          "weight": 2.0,
+          "reason": "cites data evidence: metrics/sms-holdout.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "data",
+          "rule": "corpus-data",
+          "weight": 1.5,
+          "reason": "1 data passage mentions RM-11 in the evidence folder",
+          "where": "metrics/sms-holdout.md:3"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-12",
+      "row": 13,
+      "title": "Smart scheduling assistant",
+      "timeframe": "Next",
+      "effort": 13.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 70,
+      "level": "medium",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 3.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "per-person",
+          "weight": 2.0,
+          "reason": "attributed to a named person, not to customers or data: “Per [a named person], we need an assistant that…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-person",
+          "weight": 1.0,
+          "reason": "the source column names a person with no role or evidence",
+          "where": "source"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-13",
+      "row": 14,
+      "title": "Multi-currency invoicing",
+      "timeframe": "Next",
+      "effort": 5.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 6.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "exec-asked",
+          "weight": 3.0,
+          "reason": "an exec role asked for it: “The board asked for multi-currency before…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (board)",
+          "where": "source"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-14",
+      "row": 15,
+      "title": "Technician time tracking",
+      "timeframe": "Now",
+      "effort": 5.0,
+      "origin": "customer",
+      "label": "Customer evidence",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 10.89,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "customer",
+          "rule": "customer-count",
+          "weight": 3.39,
+          "reason": "11 customer requests or votes recorded",
+          "where": "customers"
+        },
+        {
+          "origin": "customer",
+          "rule": "source-customer",
+          "weight": 3.0,
+          "reason": "the source column says customers (research)",
+          "where": "source"
+        },
+        {
+          "origin": "customer",
+          "rule": "corpus-customer",
+          "weight": 2.5,
+          "reason": "1 customer quote and 1 more note mention RM-14 in the evidence folder",
+          "where": "interviews/hvac-pros.md:10, interviews/hvac-pros.md:16"
+        },
+        {
+          "origin": "customer",
+          "rule": "evidence-customer",
+          "weight": 2.0,
+          "reason": "cites customer evidence: interviews/hvac-pros.md",
+          "where": "evidence"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-15",
+      "row": 16,
+      "title": "Dark mode",
+      "timeframe": "Later",
+      "effort": 2.0,
+      "origin": "unknown",
+      "label": "Unknown",
+      "confidence": 0,
+      "level": "none",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-16",
+      "row": 17,
+      "title": "QuickBooks sync rewrite",
+      "timeframe": "Now",
+      "effort": 8.0,
+      "origin": "techdebt",
+      "label": "Tech debt",
+      "confidence": 85,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 4.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 7.0
+      },
+      "signals": [
+        {
+          "origin": "techdebt",
+          "rule": "source-techdebt",
+          "weight": 3.0,
+          "reason": "the source column says engineering",
+          "where": "source"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tech-debt",
+          "weight": 2.0,
+          "reason": "describes tech debt or platform work: “QuickBooks sync rewrite”",
+          "where": "text"
+        },
+        {
+          "origin": "techdebt",
+          "rule": "tag-techdebt",
+          "weight": 2.0,
+          "reason": "tagged as tech debt",
+          "where": "tags"
+        },
+        {
+          "origin": "customer",
+          "rule": "ticket-export",
+          "weight": 2.5,
+          "reason": "2 support tickets link to RM-16",
+          "where": "tickets"
+        },
+        {
+          "origin": "customer",
+          "rule": "linked-tickets",
+          "weight": 1.5,
+          "reason": "1 linked ticket found in the ticket export (ZD-4620)",
+          "where": "links"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-17",
+      "row": 18,
+      "title": "Partner app marketplace",
+      "timeframe": "Later",
+      "effort": 13.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 8.5,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "per-exec",
+          "weight": 3.0,
+          "reason": "attributed to an exec role: “Strategic bet from the leadership offsite: open an app…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (leadership)",
+          "where": "source"
+        },
+        {
+          "origin": "exec",
+          "rule": "exec-forum",
+          "weight": 2.5,
+          "reason": "came from an exec forum: “Strategic bet from the leadership…”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-18",
+      "row": 19,
+      "title": "Photo annotations on jobs",
+      "timeframe": "Next",
+      "effort": 3.0,
+      "origin": "customer",
+      "label": "Customer evidence",
+      "confidence": 97,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 6.37,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "customer",
+          "rule": "customer-count",
+          "weight": 2.87,
+          "reason": "6 customer requests or votes recorded",
+          "where": "customers"
+        },
+        {
+          "origin": "customer",
+          "rule": "customers-asked",
+          "weight": 2.0,
+          "reason": "customers asked or struggled: “Technicians want to circle the problem on a…”",
+          "where": "text"
+        },
+        {
+          "origin": "customer",
+          "rule": "ticket-export",
+          "weight": 1.5,
+          "reason": "1 support ticket link to RM-18",
+          "where": "tickets"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-19",
+      "row": 20,
+      "title": "Parts inventory tracking",
+      "timeframe": "Later",
+      "effort": 8.0,
+      "origin": "competitor",
+      "label": "Competitor parity",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 12.5,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "competitor",
+          "rule": "source-competitor",
+          "weight": 3.0,
+          "reason": "the source column says competitor parity (competitive)",
+          "where": "source"
+        },
+        {
+          "origin": "competitor",
+          "rule": "rival-has-it",
+          "weight": 2.0,
+          "reason": "a named rival already has it: “ServiceTitan offers it and mid-market deals…”",
+          "where": "text"
+        },
+        {
+          "origin": "competitor",
+          "rule": "named-competitor",
+          "weight": 2.0,
+          "reason": "mentions a competitor by name: “ServiceTitan offers it and mid-market…”",
+          "where": "text"
+        },
+        {
+          "origin": "competitor",
+          "rule": "tag-competitor",
+          "weight": 2.0,
+          "reason": "tagged as parity",
+          "where": "tags"
+        },
+        {
+          "origin": "competitor",
+          "rule": "evidence-competitor",
+          "weight": 2.0,
+          "reason": "cites competitor evidence: competitors/teardown.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "competitor",
+          "rule": "corpus-competitor",
+          "weight": 1.5,
+          "reason": "1 competitor passage mentions RM-19 in the evidence folder",
+          "where": "competitors/teardown.md:5"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-20",
+      "row": 21,
+      "title": "Voice notes to job summary",
+      "timeframe": "Later",
+      "effort": 8.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 84,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 6.0,
+        "customer": 4.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "exec-asked",
+          "weight": 3.0,
+          "reason": "an exec role asked for it: “The CEO asked for this after a demo at a…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (CEO)",
+          "where": "source"
+        },
+        {
+          "origin": "customer",
+          "rule": "evidence-customer",
+          "weight": 2.0,
+          "reason": "cites customer evidence: interviews/hvac-pros.md",
+          "where": "evidence"
+        },
+        {
+          "origin": "customer",
+          "rule": "corpus-customer",
+          "weight": 2.0,
+          "reason": "1 customer quote mentions RM-20 in the evidence folder",
+          "where": "interviews/hvac-pros.md:20"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-21",
+      "row": 22,
+      "title": "Online booking widget",
+      "timeframe": "Next",
+      "effort": 5.0,
+      "origin": "unknown",
+      "label": "Unknown",
+      "confidence": 0,
+      "level": "none",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-22",
+      "row": 23,
+      "title": "Faster technician app cold start",
+      "timeframe": "Next",
+      "effort": 3.0,
+      "origin": "techdebt",
+      "label": "Tech debt",
+      "confidence": 60,
+      "level": "medium",
+      "backed": false,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 2.0
+      },
+      "signals": [
+        {
+          "origin": "techdebt",
+          "rule": "tech-debt",
+          "weight": 2.0,
+          "reason": "describes tech debt or platform work: “p95 cold start is 6.2 seconds on…”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-23",
+      "row": 24,
+      "title": "Security page for the data room",
+      "timeframe": "Later",
+      "effort": 2.0,
+      "origin": "exec",
+      "label": "Exec request (HiPPO)",
+      "confidence": 97,
+      "level": "high",
+      "backed": false,
+      "unbacked_exec": true,
+      "scores": {
+        "exec": 6.0,
+        "customer": 0.0,
+        "data": 0.0,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "exec",
+          "rule": "exec-asked",
+          "weight": 3.0,
+          "reason": "an exec role asked for it: “Our investors asked for a SOC 2 page before…”",
+          "where": "text"
+        },
+        {
+          "origin": "exec",
+          "rule": "source-exec",
+          "weight": 3.0,
+          "reason": "the source column names an exec role (CFO)",
+          "where": "source"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    },
+    {
+      "id": "RM-24",
+      "row": 25,
+      "title": "Bulk job import from CSV",
+      "timeframe": "Next",
+      "effort": 3.0,
+      "origin": "customer",
+      "label": "Customer evidence",
+      "confidence": 95,
+      "level": "high",
+      "backed": true,
+      "unbacked_exec": false,
+      "scores": {
+        "exec": 0.0,
+        "customer": 9.72,
+        "data": 1.5,
+        "competitor": 0.0,
+        "techdebt": 0.0
+      },
+      "signals": [
+        {
+          "origin": "customer",
+          "rule": "source-customer",
+          "weight": 3.0,
+          "reason": "the source column says customers",
+          "where": "source"
+        },
+        {
+          "origin": "customer",
+          "rule": "customer-count",
+          "weight": 2.72,
+          "reason": "5 customer requests or votes recorded",
+          "where": "customers"
+        },
+        {
+          "origin": "customer",
+          "rule": "ticket-export",
+          "weight": 2.5,
+          "reason": "2 support tickets link to RM-24",
+          "where": "tickets"
+        },
+        {
+          "origin": "customer",
+          "rule": "linked-tickets",
+          "weight": 1.5,
+          "reason": "1 linked ticket found in the ticket export (ZD-4700)",
+          "where": "links"
+        },
+        {
+          "origin": "data",
+          "rule": "metric",
+          "weight": 1.5,
+          "reason": "names a product metric: “…type jobs in by hand; activation takes 9 days on average.”",
+          "where": "text"
+        }
+      ],
+      "broken_refs": [],
+      "llm": null
+    }
+  ],
+  "warnings": [],
+  "llm_note": null
+}
