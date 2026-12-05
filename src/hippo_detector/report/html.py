@@ -45,6 +45,7 @@ from .common import (
     timeframe_marks,
     why,
 )
+from .presentation import enhance_report
 
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:"
 REPO = "github.com/yashkkapilesh/hippo-detector"
@@ -460,6 +461,7 @@ def _rubric() -> str:
             f'<th class="num">Weight</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
 
+@enhance_report
 def render_html(report: Report) -> str:
     s = report.summary
     title = finding(report)

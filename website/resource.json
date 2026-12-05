@@ -1,0 +1,17 @@
+{
+  "id": "hippo-detector",
+  "title": "HiPPO Detector",
+  "category": "prioritization-strategy",
+  "summary": "Know where your roadmap really came from.",
+  "useCase": "Tag roadmap items by evidence, product data, executive requests, competitor parity, technical debt or unknown origin, with confidence and reasons.",
+  "output": "A roadmap provenance report, Roadmap DNA visual, tagged CSV, evidence checks, HTML/JSON/Markdown and SVG share card.",
+  "platform": "Python CLI",
+  "type": "tool",
+  "rank": -69,
+  "helpers": [],
+  "image": "assets/tools/hippo-detector-900.webp",
+  "imageAlt": "Conceptual editorial cover for HiPPO Detector.",
+  "repository": "https://github.com/yashkkapilesh/hippo-detector",
+  "download": "downloads/tools/hippo-detector-source.zip",
+  "page": "resources/hippo-detector.html"
+}
